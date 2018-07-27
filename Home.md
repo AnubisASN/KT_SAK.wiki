@@ -37,21 +37,3 @@
         />
 
 </RelativeLayout>
-### 简单实现：
- class MainActivity : AppCompatActivity() {
- private var mRunnable:Runnable?=null
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_main)
-      var face= eArcFaceFTActivity.init(findViewById(R.id.glsurfaceView),findViewById(R.id.surfaceView))
-        mRunnable= Runnable {
-            eLog("${face.mFaceNum}")
-            if (face.mFaceNum!=0 ){
-                imageView0.setImageBitmap(face.mBitmap)
-            }
-            Handler().postDelayed(mRunnable,1000)
-        }
-        Handler().postDelayed(mRunnable,1000)
-    }
-}
-
