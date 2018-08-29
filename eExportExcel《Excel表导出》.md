@@ -13,5 +13,5 @@
  * @param sheetName: String = "记录";表内标题
 
 
-## **注意添加 getData()  方法**
-getData（）：String[]
+## **注意:在导出信息实体类中添加 getData()  方法**
+getData（）：String[] 
