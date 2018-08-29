@@ -1,7 +1,7 @@
 * Toast
 ShowTip(str: Any, i: Int = Toast.LENGTH_SHORT)
 
-* ** Log日志，自动填加类名
+* Log日志，自动填加类名
 eLog()
 eLogE()
 
