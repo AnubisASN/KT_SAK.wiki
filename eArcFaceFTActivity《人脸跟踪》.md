@@ -1,4 +1,4 @@
-# eArcFaceFTActivity <人脸跟踪>
+# eArcFaceFTActivity
 
 ### 调用：eArcFaceFTActivity=eArcFaceFTActivity.init(findViewById(R.id.glsurfaceView),findViewById(R.id.surfaceView),true,...)
 
