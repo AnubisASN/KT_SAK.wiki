@@ -1,4 +1,6 @@
 ## Toast
+
+***
 ShowTip(str: Any, i: Int = Toast.LENGTH_SHORT)
 
 ##Log日志，自动填加类名
@@ -7,9 +9,9 @@ eLogE()
 
 ##SharedPreferences文件存储操作
 ### 系统数据文件存储扩展
-eSetSystemSharedPreferences（key: Any, value: Any）
+ eSetSystemSharedPreferences（key: Any, value: Any）
 ### 系统数据文件读取扩展
-eGetSystemSharedPreferences（key：String，value: Any = ""）
+ eGetSystemSharedPreferences（key：String，value: Any = ""）
 
 ## Json解析扩展
 eJson{
@@ -82,3 +84,16 @@ fun eExecShell  (shell:String)
 @return: Int 
 fun eExecShellSilent  (shell:String) 
 }
+
+----
+
+
+
+----
+
+
+***
+
+
+----
+
