@@ -2,6 +2,7 @@
 
 ### 调用：eArcFaceFTActivity=eArcFaceFTActivity.init(findViewById(R.id.glsurfaceView),findViewById(R.id.surfaceView),true,...)
 
+
  * 说明：人脸跟踪封装开发库
  *  @初始化方法：init(){}
  * @param GLSurfaceView ：CameraGLSurfaceView；相机视图
