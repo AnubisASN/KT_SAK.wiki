@@ -1,0 +1,1 @@
+ePortMessage().getInit(mAcitvity: Activity, mPATH2: String, BAUDRATE: Int).MSG(msg:String):Boolean
