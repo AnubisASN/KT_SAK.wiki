@@ -62,9 +62,66 @@ eGetTimeDifference(nowDate: Date, endDate: Date, type: String = "hour"): Long
 eGetCurrentWeek()
 ** 获取当前时间 
 eGetCurrentTime(format: String = "yyyy-MM-dd HH:mm:ss"):String
-** 获取时间戳转格式时间
+** 获取时间戳格式转时间
  eGetCuoFormatTime(dateCuo: Long, format: String = "yyyy-MM-dd HH:mm:ss"):String
 *** }
+* 网络扩展类
+** eNetWork{
+*** 判断是否有网
+eIsNetworkAvailable(context: Context): Boolean
+*** 检测网络是否可用
+  fun eIsNetworkOnline(): Boolean
+*** 计算数据大小
+eGetFormatSize(size: Long):String
+*** 获取PING延迟
+eGetNetDelayTime(): String 
+** }
+
+* 蓝牙扩展类
+** eBluetooth{
+*** 打开蓝牙
+eOpenBluetooth(bel_name: String, context: Context)
+*** 关闭蓝牙
+eCloseBluetooth(context: Context)
+*** 设置开放检测
+eSetDiscoverableTimeout(timeout: Int = 0)
+** }
+
+* Bitmap扩展类
+** eBitmap {
+*** Bitmap释放
+    fun eGcBitmap(bitmap: Bitmap)
+*** Bitmap转Base64工具
+eBitmapToBase64(bitmap: Bitmap): String
+*** Base64转Bitmap工具
+eBase64ToBitmap(base64String: String): Bitmap
+*** 图片旋转
+eRotateMyBitmap(bmp: Bitmap, mCameraID: Int = 1): Bitmap
+** }
+
+* 字符转换扩展类---------------------------------------------------------------
+** eString {
+*** 数值段获取
+ eGetNumberPeriod(str: String, start: Any, end: Any): String 
+*** 判断是否为中文
+eIsChinese(c: Char)
+*** 判断是否有英文
+eHasEglish(chars: CharArray): Boolean
+*** 十六进制字符串转字节
+eGetHexStringToBytes(hexString: String): ByteArray
+*** 字符转字节
+eGetCharToByte(c: Char) 
+*** 字节转字符串
+    fun eBytesToHexString(src: ByteArray, lenth: Int): String
+** }
+
+* 运行权限扩展类
+** ePermissions {
+*** 授权判断
+eSetPermissions(activity: Activity, permissionsArray: Array<out String>, requestCode: Int = 1): Boolean
+*** 显示授权设置
+eSetOnRequestPermissionsResult(activity: Activity, requestCode: Int, permissions: Array<String>, grantResults: IntArray, isPermissionsOKHint: String = "", isPermissionsNoHint: String = "")
+** }
 
 *  Android运行linux命令
 ** eShell{
