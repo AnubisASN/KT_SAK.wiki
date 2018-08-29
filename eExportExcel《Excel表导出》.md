@@ -11,3 +11,7 @@
  * @param pathName:String = "Record";存储文件夹名
  * @param fileName: String = "记录"；文件名
  * @param sheetName: String = "记录";表内标题
+
+
+## **注意添加 getData()  方法**
+getData（）：String[]
