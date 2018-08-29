@@ -99,7 +99,7 @@ eBase64ToBitmap(base64String: String): Bitmap
 eRotateMyBitmap(bmp: Bitmap, mCameraID: Int = 1): Bitmap
 ** }
 
-* 字符转换扩展类---------------------------------------------------------------
+* 字符转换扩展类 
 ** eString {
 *** 数值段获取
  eGetNumberPeriod(str: String, start: Any, end: Any): String 
@@ -113,6 +113,8 @@ eGetHexStringToBytes(hexString: String): ByteArray
 eGetCharToByte(c: Char) 
 *** 字节转字符串
     fun eBytesToHexString(src: ByteArray, lenth: Int): String
+*** MD5加密
+eEncodeMD5(str: String, digits: Int = 32)
 ** }
 
 * 运行权限扩展类
