@@ -1,9 +1,9 @@
 # eArcFaceFTActivity <人脸跟踪>
 
-### 调用：eArcFaceFTActivity.init(findViewById(R.id.glsurfaceView),findViewById(R.id.surfaceView),true,...)
+### 调用：eArcFaceFTActivity=eArcFaceFTActivity.init(findViewById(R.id.glsurfaceView),findViewById(R.id.surfaceView),true,...)
 
  * 说明：人脸跟踪封装开发库
- * @init(){}
+ *  @初始化方法：init(){}
  * @GLSurfaceView ：CameraGLSurfaceView；相机视图
  * @SurfaceView：CameraSurfaceView；表面视图
  * @isReturmFaceBitmap：Boolean=false; 返回人脸矩阵截图
