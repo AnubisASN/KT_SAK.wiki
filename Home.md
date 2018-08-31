@@ -86,7 +86,7 @@ override fun onCreate(savedInstanceState: Bundle?) {
 
 
 
-![长这个样](http://www.anubisasn.top/GitHub/Pic/face.png)
+![长这个样](https://github.com/AnubisASN/KT_IVA/blob/master/face.png)
 
 
 
