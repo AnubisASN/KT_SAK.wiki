@@ -68,7 +68,7 @@ override fun onCreate(savedInstanceState: Bundle?) {
 
         setContentView(R.layout.activity_main)
 
-      ### var face= eArcFaceFTActivity.init(findViewById(R.id.glsurfaceView),findViewById(R.id.surfaceView))
+### var face= eArcFaceFTActivity.init(findViewById(R.id.glsurfaceView),findViewById(R.id.surfaceView))
 
         mRunnable= Runnable {
 
