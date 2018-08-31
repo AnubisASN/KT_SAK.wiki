@@ -22,7 +22,7 @@ com.github.AnubisASN.KT_SAK:x.x.x
 
 
 
-# 直接举个栗子吧说明一下作用吧!
+# 直接举个栗子吧!
 
 ### 添加依赖库：
  implementation 'com.github.AnubisASN.KT_SAK:module_ArcFaceFT:1.5.9'
@@ -68,7 +68,7 @@ override fun onCreate(savedInstanceState: Bundle?) {
 
         setContentView(R.layout.activity_main)
 
-      var face= eArcFaceFTActivity.init(findViewById(R.id.glsurfaceView),findViewById(R.id.surfaceView))
+      ### var face= eArcFaceFTActivity.init(findViewById(R.id.glsurfaceView),findViewById(R.id.surfaceView))
 
         mRunnable= Runnable {
 
