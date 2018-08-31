@@ -3,8 +3,26 @@
 
 本人有点懒，简单写了一下教程，应该可以看懂吧，看不懂就去看源码，应该是不难的。
 [得到它](https://www.jitpack.io/#AnubisASN/KT_SAK)
+### 父库：
+com.github.AnubisASN.KT_SAK:x.x.x
 
-直接举个栗子吧说明一下作用吧!
+将能使用所有的功能模块
+
+
+
+### 子库：
+* com.github.AnubisASN.KT_SAK:module_ArcFaceFT:x.x.x
+* com.github.AnubisASN.KT_SAK:module_Extends:x.x.x
+* com.github.AnubisASN.KT_SAK:module_GreenDao:x.x.x
+* com.github.AnubisASN.KT_SAK:module_TTS:x.x.x
+* com.github.AnubisASN.KT_SAK:module_PortMSG:x.x.x
+* com.github.AnubisASN.KT_SAK:module_Office:x.x.x
+
+将能使用独立的功能模块
+
+
+
+# 直接举个栗子吧说明一下作用吧!
 
 ### 添加依赖库：
  implementation 'com.github.AnubisASN.KT_SAK:module_ArcFaceFT:1.5.9'
@@ -69,6 +87,11 @@ override fun onCreate(savedInstanceState: Bundle?) {
 
 
 ![长这个样](http://www.anubisasn.top/GitHub/Pic/face.png)
+
+
+
+
+
 
 
 
