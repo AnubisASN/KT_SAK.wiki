@@ -17,6 +17,7 @@ com.github.AnubisASN.KT_SAK:x.x.x
 * com.github.AnubisASN.KT_SAK:module_TTS:x.x.x
 * com.github.AnubisASN.KT_SAK:module_PortMSG:x.x.x
 * com.github.AnubisASN.KT_SAK:module_Office:x.x.x
+* com.github.AnubisASN.KT_SAK:module_WiFi:x.x.x (暂时支持安卓7.0以下)
 
 将能使用独立的功能模块
 
