@@ -19,7 +19,7 @@
  * @return: eTTS
 
 
- * @参数设置方法：setParams()
+ * @参数设置方法(可不调用)：setParams()
  * @param voiceMode: VoiceModel;语音合成模型
  * @param volume: Int;设置音量
  * @param speed: Int;设置速度
