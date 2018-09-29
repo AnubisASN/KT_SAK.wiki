@@ -1,5 +1,13 @@
 # eGreenDao
 
+# GreenDao数据库操作
+        dependencies {
+        classpath 'org.greenrobot:greendao-gradle-plugin:3.2.2' // add plugin
+    }
+
+    apply plugin: 'org.greenrobot.greendao' // apply plugin
+    implementation 'org.greenrobot:greendao:3.2.2' // add library
+
 ### 初始化：eOperationDao(context: Context, val greenDaoClassName: String = "com.anubis.modlue_greendao.Gen", DB_NAME: String = "DB_NAME")
 
 
