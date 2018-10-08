@@ -21,3 +21,9 @@
 
 
 ### 参数设置：setParameters ( color: Int = this.color, stroke: Int = this.stroke, isShearFaceBitmap: Boolean =  this.isShearFaceBitmap, shearNum: Int = this.shearNum, cameraId: Int = mCameraID) 
+
+
+### 相机预览初始化：restartCamera（）
+
+
+### 相机关闭：closeCamera（）
