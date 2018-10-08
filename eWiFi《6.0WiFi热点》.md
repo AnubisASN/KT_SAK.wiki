@@ -1,0 +1,22 @@
+# eWiFi
+
+### 创建热点：eCreateWifiHotspot(context: Context, SSID: String = "AnubisASN", PSW: String = "anubisasn", HiddenSSID: Boolean = true):String
+
+*说明：eWiFi热点
+ * @初始化方法：eCreateWifiHotspot()
+ * @param Gcontext: Context；意图
+ * @param SSID: String；WiFi名
+ * @param PSW: String; WiFi密码
+ * @param HiddenSSID: Boolean； 是否隐藏
+ * @return Hint:String; 返回提示
+ * @设置方法：eCloseWifiHotspot()
+ * @param context:Context; 意图
+ * @return result:Boolean; 返回提示
+
+
+### 关闭热点：eCloseWifiHotspot(context: Context): Boolean
+
+*说明：eWiFi热点
+ * @设置方法：eCloseWifiHotspot()
+ * @param context:Context; 意图
+ * @return result:Boolean; 返回提示
