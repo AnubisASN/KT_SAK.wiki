@@ -1,6 +1,6 @@
 # eArcFaceFTActivity
 
-### 调用：eArcFaceFTActivity=init(GLSurfaceView: CameraGLSurfaceView, SurfaceView: CameraSurfaceView,CameraState:Boolean=true, color: Int = Color.GREEN, stroke: Int = 2, isShearFaceBitmap: Boolean = false, shearNum:Int=50,cameraId: Int = 1, onClickCameraSwitch: View? = null)
+### 初始化调用：eArcFaceFTActivity=init(GLSurfaceView: CameraGLSurfaceView, SurfaceView: CameraSurfaceView,CameraState:Boolean=true, color: Int = Color.GREEN, stroke: Int = 2, isShearFaceBitmap: Boolean = false, shearNum:Int=50,cameraId: Int = 1, onClickCameraSwitch: View? = null)
 
  * 说明：人脸跟踪封装开发库
  *  @初始化方法：init(){}
@@ -18,3 +18,6 @@
  *                       mBitmap: Bitmap；人脸BitMap图片
  *                       mAFT_FSDKFace: AFT_FSDKFace；人脸信息集
  *                              }
+
+
+### 参数设置：setParameters ( color: Int = this.color, stroke: Int = this.stroke, isShearFaceBitmap: Boolean =  this.isShearFaceBitmap, shearNum: Int = this.shearNum, cameraId: Int = mCameraID) 
