@@ -20,3 +20,11 @@
  * @设置方法：eCloseWifiHotspot()
  * @param context:Context; 意图
  * @return result:Boolean; 返回提示
+
+
+### 热点扫描：eGetScanWiFi(context: Context): MutableList<ScanResult>？
+
+*说明：eWiFi扫描
+ * @wifi扫描方法：eGetScanWiFi（）
+ * @param context:Context; 意图
+ * @return mWifiList:MutableList<ScanResult>;信息列表
