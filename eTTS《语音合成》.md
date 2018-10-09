@@ -9,7 +9,7 @@
 
 
  * 说明：语音合成封装开发库
- * @初始化方法：initTTS()
+ * @初始化方法：ttsInit()
  * @param activity: Application；应用程序
  * @param mHandler: Handler；语音合成消息回调
  * @param ttsMode: TTSMode；语音合成模式（在线or离在混合）
