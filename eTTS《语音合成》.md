@@ -2,12 +2,6 @@
 
 ### 语音合成引擎初始化：mTTS=eTTS.initTTS(mApplication: Application, mHandler: Handler, ttsMode: TTSMode = TTSMode.MIX, voiceMode: VoiceModel = VoiceModel.CHILDREN, ParamMixMode: ParamMixMode = com.anubis.module_tts.Bean.ParamMixMode.MIX_MODE_HIGH_SPEED_NETWORK, AID_AKY_SKY: Array<String> = arrayOf("myApp ID", "myAPI Key", "mySecret Key"))
 
-
-### 语音合成引擎设置：mTTS.setParams(voiceMode: VoiceModel = VoiceModel.CHILDREN, volume: Int = 9, speed: Int = 5, pitch: Int = 5)
-
-### 语音合成引擎调用：mTTS.speak(text: String) 
-
-
  * 说明：语音合成封装开发库
  * @初始化方法：ttsInit()
  * @param activity: Application；应用程序
@@ -19,6 +13,9 @@
  * @return: eTTS
 
 
+
+### 语音合成引擎设置：mTTS.setParams(voiceMode: VoiceModel = VoiceModel.CHILDREN, volume: Int = 9, speed: Int = 5, pitch: Int = 5)
+
  * @参数设置方法(可不调用)：setParams()
  * @param voiceMode: VoiceModel;语音合成模型
  * @param volume: Int;设置音量
@@ -27,5 +24,10 @@
  * @return:eTTS
 
 
+### 语音合成引擎调用：mTTS.speak(text: String) 
+
  * @语音合成：speak（）
  * @param text:String;合成内容
+
+
+
