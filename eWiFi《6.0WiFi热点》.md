@@ -1,4 +1,9 @@
 # eWiFi
+## 添加权限<6.0
+    <uses-permission android:name="ACTION_MANAGE_WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+
 
 ### 创建热点：eCreateWifiHotspot(context: Context, SSID: String = "AnubisASN", PSW: String = "anubisasn", HiddenSSID: Boolean = true):String
 
