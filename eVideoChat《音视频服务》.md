@@ -1,8 +1,8 @@
 # eVideoChat
 
 ### 调用方法：        val intent = Intent(this@MainActivity, eVideoChat::class.java)
-                        intent.putExtra("ChannelName", MSG)
-                        startActivity(intent)
+###                      intent.putExtra("ChannelName", MSG)
+###                       startActivity(intent)
 
  * 说明：音视频封装开发库
  * @param ChannelName ：String；频道
