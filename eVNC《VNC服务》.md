@@ -7,4 +7,4 @@
  *类说明：安卓开启VNC服务
  *  @初始化方法：startVNCs()
  * @param mAcitvity: Activity；活动
- * @return: Boolean  
+ * @return: Boolean  (5901)
