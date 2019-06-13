@@ -18,7 +18,14 @@ com.github.AnubisASN.KT_SAK:x.x.x
 * com.github.AnubisASN.KT_SAK:module_PortMSG:x.x.x
 * com.github.AnubisASN.KT_SAK:module_Office:x.x.x
 * com.github.AnubisASN.KT_SAK:module_WiFi:x.x.x (暂时支持安卓7.0以下)
-
+* com.github.AnubisASN.KT_SAK:module_FTP:x.x.x
+* com.github.AnubisASN.KT_SAK:module_VideoChat:x.x.x
+* com.github.AnubisASN.KT_SAK:module_ASRW:x.x.x
+* com.github.AnubisASN.KT_SAK:module_VNC:x.x.x
+* com.github.AnubisASN.KT_SAK:module_ArcFace:x.x.x
+* com.github.AnubisASN.KT_SAK:module_Utils:x.x.x
+* com.github.AnubisASN.KT_SAK:module_CardOTG:x.x.x
+* com.github.AnubisASN.KT_SAK:module_QRCode:x.x.x
 将能使用独立的功能模块
 
 
