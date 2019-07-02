@@ -1,0 +1,47 @@
+# eHttpServer
+
+ *说明：开启HTTP服务
+ * @调用方法：eStart()
+ * @param className: Class<*>；解析器类
+ * @port: String =3334；端口号
+ * @return: eHTTPD?
+
+### 开启HTTP服务：eHttpServer.eStart(className: Class<*>, port: String = "3334"):eHTTPD
+
+
+
+ *说明： 关闭HTTP服务
+ * @调用方法：eStop()
+ * @return: Boolean
+
+###  关闭HTTP服务：eHttpServer.eStop()
+
+解析器Demo：
+<pre><code>class eHTTPDTest: eHTTPD() {
+    public override fun serve(session: IHTTPSession): Response {
+        try {
+            // 这一句话必须要写，否则在获取数据时，获取不到数据
+            session.parseBody(HashMap())
+        } catch (e: IOException) {
+            e.printStackTrace()
+        } catch (e: eHTTPD.ResponseException) {
+            e.printStackTrace()
+        }
+        val method = session.method
+        val uri = session.uri
+        val parms = session.parms
+        val data = parms["data"]
+//        Hint("method:$method---uri:$uri---data:$data")
+//        method:GET---uri:/ss---data:555
+        return newFixedLengthResponse(StringBuilder().append("HTTP Server 创建成功").toString())
+    }
+}</code></pre>
+***
+
+
+
+
+
+***
+
+***
