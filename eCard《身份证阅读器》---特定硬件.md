@@ -1,11 +1,13 @@
-### fun otgInit(app: Application, appHandler: Handler)
-
  *类说明：活体检测+人脸跟踪
  *  @初始化连接方法：otgInit()
  * @param app: Application; APP
  * @param handleOtg: Handler；消息回调
  * @return: null
  */  
+
+### fun otgInit(app: Application, appHandler: Handler)
+
+
 
 ` private fun handleOtg(msg: Message) {`
         `if (msg.what == 99 || msg.what == 100) {`
