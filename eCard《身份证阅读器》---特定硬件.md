@@ -1,4 +1,4 @@
- *类说明：活体检测+人脸跟踪
+ *类说明：华视身份证阅读器
  *  @初始化连接方法：otgInit()
  * @param app: Application; APP
  * @param handleOtg: Handler；消息回调
