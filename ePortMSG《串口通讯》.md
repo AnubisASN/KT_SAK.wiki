@@ -21,7 +21,7 @@
  * @param BAUDRATE：Int；波动
  * @return: Boolean
 
-### 调用：getMSG(activity: Activity, mHandle: Handler, mPATH: String = "/dev/ttyS3", BAUDRATE: Int = 9600): Boolean
+### 调用：ePortMSG.getMSG(activity: Activity, mHandle: Handler, mPATH: String = "/dev/ttyS3", BAUDRATE: Int = 9600): Boolean
 
 
 
