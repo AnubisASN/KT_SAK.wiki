@@ -3,10 +3,11 @@
  *说明：开启HTTP服务
  * @调用方法：eStart()
  * @param className: Class<*>；解析器类
- * @port: String =3334；端口号
- * @return: eHTTPD?
+ * @param port: String =3334；端口号
+ * @param: handler: Handler?=null  //使用默认解析器通知回调
+ * @return: eHTTPD?  HTTP服务
 
-### 开启HTTP服务：eHttpServer.eStart(className: Class<*>, port: String = "3334"):eHTTPD
+### 开启HTTP服务：eStart(`class`: Class<*>?=eResolver::class.java, port: Int = 3334, handler: Handler?=null): eHTTPD? 
 
 
 
@@ -16,30 +17,63 @@
 
 ###  关闭HTTP服务：eHttpServer.eStop()
 
+
+     *说明： 文件上传解析
+     * @调用方法：fileParse()
+     * @param session: IHTTPSession； 会话通道
+     * @param fileParms: String ; 上传文件属性名
+     * @param savePath: String ; 保存路径
+     * @return: String?
+
+###  文件上传解析：fileParse(session: IHTTPSession, fileParms: String, savePath: String = path): String?
+
+
+     *说明： 服务端文件推送
+     * @调用方法：filePush()
+     * @param session: IHTTPSession； 会话通道
+     * @param pathName: String ; 文件路径
+     * @return: Response?
+
+###  服务端文件推送：filePush(session: IHTTPSession, pathName: String): Response
+
+
+
+     *说明：  Raw 解析
+     * @param session: IHTTPSession； 会话通道
+     * @return: String? 结果
+
+###  Raw 解析：rawParse(session: IHTTPSession): String?
+
+
+
+     *说明：常用数据解析
+     * @param session: IHTTPSession； 会话通道
+     * @return: MutableMap<String, String>? ； 参数集合
+
+###  解析：sessionParse(session: IHTTPSession) : MutableMap<String, String>?
+
+
+
+
 解析器Demo：
-<pre><code>class eHTTPDTest: eHTTPD() {
-    public override fun serve(session: IHTTPSession): Response {
-        try {
-            // 这一句话必须要写，否则在获取数据时，获取不到数据
-            session.parseBody(HashMap())
-        } catch (e: IOException) {
-            e.printStackTrace()
-        } catch (e: eHTTPD.ResponseException) {
-            e.printStackTrace()
-        }
-        val method = session.method
-        val uri = session.uri
-        val parms = session.parms
-        val data = parms["data"]
-//        Hint("method:$method---uri:$uri---data:$data")
-//        method:GET---uri:/ss---data:555
-        return newFixedLengthResponse(StringBuilder().append("HTTP Server 创建成功").toString())
-    }
-}</code></pre>
+<pre><code>class eResolver(port: Int = 3335, handler: Handler? = null) : eHTTPD(port, handler) {
+
+
+    public override fun serve(session: IHTTPSession, handler: Handler?): Response {
+        val uri = session.uri.replace("/", "").apply { eLog("uri:$this") }
+        return Response.newFixedLengthResponse(when (uri) {
+            "File" -> if (fileParse(session, "file").apply { eLog("path:$this") } != null)
+                "上传成功"
+            else "上传失败"
+            "Raw" -> rawParse(session)
+            "Data"-> if (sessionParse(session).apply {
+                        eLog("${this?.get("user")}--${this?.get("password")}")
+                    }!=null) "成功" else "解析错误"
+            "" ->return filePush(session, eManage.path + "Test.html")
+            else -> return filePush(session, eManage.path + uri)
+        })
+    }</code></pre>
 ***
-
-
-
 
 
 ***
