@@ -1,4 +1,4 @@
-# eHttpServer
+ = eHttpServer
 
  *说明：开启HTTP服务
  * @调用方法：eStart()
@@ -7,7 +7,7 @@
  * @param: handler: Handler?=null  //使用默认解析器通知回调
  * @return: eHTTPD?  HTTP服务
 
-### 开启HTTP服务：eStart(`class`: Class<*>?=eResolver::class.java, port: Int = 3334, handler: Handler?=null): eHTTPD? 
+===  开启HTTP服务：eStart(`class`: Class<*>?=eResolver::class.java, port: Int = 3334, handler: Handler?=null): eHTTPD? 
 
 
 
@@ -15,7 +15,7 @@
  * @调用方法：eStop()
  * @return: Boolean
 
-###  关闭HTTP服务：eHttpServer.eStop()
+===  关闭HTTP服务：eHttpServer.eStop()
 
 
      *说明： 文件上传解析
@@ -25,7 +25,7 @@
      * @param savePath: String ; 保存路径
      * @return: String?
 
-###  文件上传解析：fileParse(session: IHTTPSession, fileParms: String, savePath: String = path): String?
+===   文件上传解析：fileParse(session: IHTTPSession, fileParms: String, savePath: String = path): String?
 
 
      *说明： 服务端文件推送
@@ -34,7 +34,7 @@
      * @param pathName: String ; 文件路径
      * @return: Response?
 
-###  服务端文件推送：filePush(session: IHTTPSession, pathName: String): Response
+===   服务端文件推送：filePush(session: IHTTPSession, pathName: String): Response
 
 
 
@@ -42,7 +42,7 @@
      * @param session: IHTTPSession； 会话通道
      * @return: String? 结果
 
-###  Raw 解析：rawParse(session: IHTTPSession): String?
+===   Raw 解析：rawParse(session: IHTTPSession): String?
 
 
 
@@ -50,7 +50,7 @@
      * @param session: IHTTPSession； 会话通道
      * @return: MutableMap<String, String>? ； 参数集合
 
-###  解析：sessionParse(session: IHTTPSession) : MutableMap<String, String>?
+===  解析：sessionParse(session: IHTTPSession) : MutableMap<String, String>?
 
 
 
