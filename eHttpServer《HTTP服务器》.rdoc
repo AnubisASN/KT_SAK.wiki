@@ -75,7 +75,11 @@
     }</code></pre>
 ***
 
-
-***
-
-***
+=== 回调类型
+object eResolverType{
+    val NULL_PARSE = 0  //httpResult  返回自定义结果
+    val FILE_PARSE= 1   //文件上传解析 （文件路径）
+    val RAW_PARSE = 2   //raw解析 返回上传字符串
+    val SESSION_PARSE= 3  //常用数据解析 返回 HashMap
+    val FILE_PUSH = 4   //文件推送  返回推送文件路径
+}
