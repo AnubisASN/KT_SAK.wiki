@@ -31,6 +31,7 @@ com.github.AnubisASN.KT_SAK:x.x.x
 * com.github.AnubisASN.KT_SAK:module_QRCode:x.x.x
 * com.github.AnubisASN.KT_SAK:module_HttpServer:x.x.x
 * com.github.AnubisASN.KT_SAK:module_CrashMSG（开发中）
+
 将能使用独立的功能模块（持续更新～）
 
 
