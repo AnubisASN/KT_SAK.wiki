@@ -23,7 +23,6 @@ com.github.AnubisASN.KT_SAK:x.x.x
 * com.github.AnubisASN.KT_SAK:module_VideoChat:x.x.x
 * com.github.AnubisASN.KT_SAK:module_ASRW:x.x.x
 * com.github.AnubisASN.KT_SAK:module_VNC:x.x.x
-* com.github.AnubisASN.KT_SAK:module_ArcFace:x.x.x
 * com.github.AnubisASN.KT_SAK:module_Utils:x.x.x
 * com.github.AnubisASN.KT_SAK:module_Picker:x.x.x
 * com.github.AnubisASN.KT_SAK:module_Map:x.x.x
