@@ -1,52 +1,61 @@
-# eTCP
+# 类说明：TCP通讯封装
+    //回调接口
+    interface ICallBack
 
-    /**
-     * 说明：消息处理类
-     * @数据类：receiveMSG
-     * @param ip: String；消息IP
-     * @param code: Int? = null；状态码
-     * @param msg: String? = null；回调消息
-     */
- ###   data class receiveMSG(var ip: String, var code: Int? = null, var msg: String? = null)
-
-    /**
-     * 说明：通道管理类
-     * @数据类：dataSocket
-     * @param os: OutputStream? = null；输出流
-     * @param `in`: InputStream? = null ；输入流
-     * @param receivesThread: Thread? = null；接收线程
-     */
- ###   data class dataSocket(var os: OutputStream? = null, var `in`: InputStream? = null, var receivesThread: Thread? = null)
+    //消息封装类
+    data class receiveMSG(var address: String, var code: Int? = null, var msg: String? = null)
 
 
-    //客户端多线程管理器
-  ###   val eSocketHashMap: HashMap<String, dataSocket> = HashMap()
+# 客户端模式
+    val HANDLER_FAILURE_CODE = -1  //连接失败
+    val HANDLER_ERROR_CODE = -2   //连接错误
+    val HANDLER_CLOSE_CODE = 0     //关闭连接
+    val HANDLER_CONNECT_CODE = 1  //连接成功
+    val HANDLER_MSG_CODE = 2    //接收消息
+
+    //客户端多线程管理
+    val eClientHashMap: HashMap<String, Socket?> = HashMap()
+
 
     /**
      * 说明：TCP客户端连接
-     * @方法：eSocketConnect()
+     * @方法suspend： eSocketConnect()
      * @param ip: String；连接IP
      * @param port: Int；连接端口
      * @param tcpHandler: Handler；消息回调
+     * @param condition: ICallBack? = null; 接收数据校验回调
      * @param isReceove: Boolean = true: 是否运行接收线程
      * @return: NULL
      */
-### TCP客户端调用：eTCP.eSocketConnect(ip: String, port: Int, tcpHandler: Handler, isReceove: Boolean = true)
+### 调用： eSocketConnect(ip: String, port: Int, tcpHandler: Handler, condition: ICallBack? = null, isReceove: Boolean = true)
 
 
-    //    服务端多线程管理器
-  ###   val eServerSocketHashMap: HashMap<String, eTCP.dataSocket> = HashMap()
 
-    /**
+
+
+# 服务端模式
+    val SHANDLER_FAILURE_CODE = -11  //创建失败
+    val SHANDLER_ERROR_CODE = -22   //连接失败
+    val SHANDLER_CLOSE_CODE = -33     //连接关闭
+    val SHANDLER_CREATE_CLOSE_CODE = -44  //服务关闭
+    val SHANDLER_SUCCEED_CODE = 33     //创建成功
+    val SHANDLER_CONNECT_CODE = 11  //连接成功
+    val SHANDLER_MSG_CODE = 22    //接收消息
+
+//服务端多线程管理
+    val eServerHashMap: HashMap<String, Socket?> = HashMap()
+
+
+
+
+     /**
      * 说明：TCP服务端创建
      * @方法：eServerSocket()
      * @param port: Int = 3335;本地开启端口
      * @param tcpHandler: Handler;消息回调
-     * @return:NULL
+     * @param condition: ICallBack? = null; 接收数据校验回调
      */
-###  TCP服务端创建：eTCP.eServerSocket(port: Int = 3335, tcpHandler: Handler)
-
-
+###  TCP服务端创建：eServerSocket(tcpHandler: Handler, port: Int = 3335, condition: ICallBack? = null)
 
 
     /**
@@ -58,26 +67,40 @@
 
 
 
+
+
+# 公用
+
     /**
      * 说明：启动TCP接收线程  
      * @方法：eSocketReceive()
      * @param ip: String；连接IP
+     * @param socket: Socket；管道
      * @param tcpHandler: Handler；消息回调
-     * @param hashMap: HashMap<String, dataSocket> ;线程管理器
-     * @param isReceove: Boolean = true: 是否自动运行接收线程
+     * @param hashMap: HashMap<String, dataSocket?> ; 资源管理
+     * @param condition: ICallBack? = null: 接收数据校验回调
      * @return:Boolean
      */
-### 启动TCP接收线程：eTCP.eSocketReceive(ip: String, tcpHandler: Handler, hashMap: HashMap<String, dataSocket>, isReceove: Boolean = true): Boolean
-
-
+### TCP接收线程：eSocketReceive(ip: String, socket: Socket, tcpHandler: Handler, hashMap: HashMap<String, Socket?>, condition: ICallBack? = null): Boolean
 
 
     /**
      * 说明：TCP发送
      * @方法：eSocketSend()
-     * @param ip: String；对象IP
      * @param str: String；发送消息
-     * @param hashMap: HashMap<String, dataSocket> ;线程管理器
+     * @param ip: String?=null；对象IP
+     * @param hashMap: HashMap<String, dataSocket?> = eServerHashMap ; 资源管理
+     * @param symbol: String = "|" 分隔符(每次发送1024)
      * @return:Boolean
      */
-### TCP发送：eTCP.eSocketSend(ip: String, str: String, hashMap: HashMap<String, dataSocket>): Boolean
+### TCP发送：eSocketSend(str: String, ip: String? = null, hashMap: HashMap<String, Socket?> = eServerHashMap, symbol: String = "|"): Boolean
+
+
+    /**
+     * 说明：接收线程关闭
+     * @方法：eCloseReceives()
+     * @param hashMap: HashMap<String, dataSocket?> ;资源管理
+     * @param ip: String?=null；对象IP
+     * @return:Boolean
+     */
+### TCP接收线程关闭： eCloseReceives( hashMap: HashMap<String, Socket?>,ip: String? = null): Boolean
