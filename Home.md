@@ -13,25 +13,34 @@ com.github.AnubisASN.KT_SAK:x.x.x
 ### 子库：
 * com.github.AnubisASN.KT_SAK:module_ArcFaceFT:x.x.x
 * com.github.AnubisASN.KT_SAK:module_ArcFace:x.x.x
-* com.github.AnubisASN.KT_SAK:module_Extends:x.x.x
-* com.github.AnubisASN.KT_SAK:module_GreenDao:x.x.x
-* com.github.AnubisASN.KT_SAK:module_TTS:x.x.x
-* com.github.AnubisASN.KT_SAK:module_PortMSG:x.x.x
-* com.github.AnubisASN.KT_SAK:module_Office:x.x.x
-* com.github.AnubisASN.KT_SAK:module_WiFi:x.x.x (暂时支持安卓7.0以下)
-* com.github.AnubisASN.KT_SAK:module_FTP:x.x.x
-* com.github.AnubisASN.KT_SAK:module_VideoChat:x.x.x
 * com.github.AnubisASN.KT_SAK:module_ASRW:x.x.x
-* com.github.AnubisASN.KT_SAK:module_VNC:x.x.x
-* com.github.AnubisASN.KT_SAK:module_Utils:x.x.x
-* com.github.AnubisASN.KT_SAK:module_Picker:x.x.x
+* com.github.AnubisASN.KT_SAK:module_Camera:x.x.x
+* com.github.AnubisASN.KT_SAK:module_CardOTG:x.x.x
+* com.github.AnubisASN.KT_SAK:module_Detection:x.x.x
+* com.github.AnubisASN.KT_SAK:module_Extends:x.x.x
+* com.github.AnubisASN.KT_SAK:module_FaceLandmark:x.x.x
+* com.github.AnubisASN.KT_SAK:module_FTP:x.x.x
+* com.github.AnubisASN.KT_SAK:module_GreenDao:x.x.x
+* com.github.AnubisASN.KT_SAK:module_HttpServer:x.x.x
 * com.github.AnubisASN.KT_SAK:module_Map:x.x.x
 * com.github.AnubisASN.KT_SAK:module_Navigate:x.x.x
-* com.github.AnubisASN.KT_SAK:module_CardOTG:x.x.x
+* com.github.AnubisASN.KT_SAK:module_Office:x.x.x
+* com.github.AnubisASN.KT_SAK:module_OpenCV:x.x.x
+* com.github.AnubisASN.KT_SAK:module_Picker:x.x.x
+* com.github.AnubisASN.KT_SAK:module_PortMSG:x.x.x
 * com.github.AnubisASN.KT_SAK:module_QRCode:x.x.x
-* com.github.AnubisASN.KT_SAK:module_HttpServer:x.x.x
-* com.github.AnubisASN.KT_SAK:module_TextRecognition:x.x.x
 * com.github.AnubisASN.KT_SAK:module_TCP:x.x.x
+* com.github.AnubisASN.KT_SAK:module_TensorFlow:x.x.x
+* com.github.AnubisASN.KT_SAK:module_TextRecognition:x.x.x
+* com.github.AnubisASN.KT_SAK:module_TTS:x.x.x
+* com.github.AnubisASN.KT_SAK:module_UDevice:x.x.x
+* com.github.AnubisASN.KT_SAK:module_Utils:x.x.x
+* com.github.AnubisASN.KT_SAK:module_VideoChat:x.x.x
+* com.github.AnubisASN.KT_SAK:module_VNC:x.x.x
+* com.github.AnubisASN.KT_SAK:module_WebRTC:x.x.x
+* com.github.AnubisASN.KT_SAK:module_WebSocket:x.x.x
+* com.github.AnubisASN.KT_SAK:module_WiFi:x.x.x (暂时支持安卓7.0以下)
+* com.github.AnubisASN.KT_SAK:module_Xpath:x.x.x
 
 将能使用独立的功能模块（持续更新～）
 
