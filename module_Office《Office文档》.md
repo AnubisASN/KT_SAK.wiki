@@ -1,4 +1,5 @@
 # eExportExcel
+# 类说明：Excel生成导出
 
 ### 调用：eExportExcel(mAcitvity:Activity, mTitle:Array<String>, mDatas:MutableList<Any>,pathName:String,fileName: String,sheetName: String )
 
