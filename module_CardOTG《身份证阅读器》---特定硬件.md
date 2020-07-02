@@ -1,4 +1,4 @@
- *类说明：华视身份证阅读器
+ *类说明：身份证阅读器
  *  @初始化连接方法：otgInit()
  * @param app: Application; APP
  * @param handleOtg: Handler；消息回调
