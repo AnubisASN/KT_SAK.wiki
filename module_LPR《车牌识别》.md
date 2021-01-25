@@ -3,6 +3,7 @@
 # 配置说明：
 ## 1.导入Module，替换模块build apply的 application 与 library
 ## 2.配置项目 properties 的NDK路径
+## 3.跟据自己的开发平台，设置模块 build.gradle第18行代码是否要注释.
 
 
  *说明： 
