@@ -18,3 +18,7 @@
 
 *说明：  
  * @释放方法：eCleanRecognizer()
+
+*说明： 默认界面 eLPRActivity
+ * @释放方法：CAMERAID_CODE  相机ID  
+
