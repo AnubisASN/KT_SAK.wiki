@@ -32,21 +32,21 @@
      * @param return Dialog
       */
    ###  open fun eDefaultShow(
-            title: String? = null,
-            body: String? = null,
-            foot: String? = null,
-            btOK: String? = null,
+          title: String? = null,
+          body: String? = null,
+           foot: String? = null,
+           btOK: String? = null,
             btCancel: String? = null,
-            isShowClose: Boolean = false,
+        isShowClose: Boolean = false,
             isShowAVI: Boolean = false,
-            isDisableBack: Boolean = true,
-            isCanceledOnTouchOutside: Boolean = false,
-            gravity: Int = Gravity.CENTER,
-            x: Int = 0,
-            y: Int = 0,
-            alpha: Float = 1f,
-            buttonReplyTime: Long = 100L,
-            onClickAnimation:((View?,Long)->Unit)?=null,
+          isDisableBack: Boolean = true,
+           isCanceledOnTouchOutside: Boolean = false,
+           gravity: Int = Gravity.CENTER,
+          x: Int = 0,
+           y: Int = 0,
+           alpha: Float = 1f,
+             buttonReplyTime: Long = 100L,
+             onClickAnimation:((View?,Long)->Unit)?=null,
             ICallBackEdit: ICallBackEdit? = null,
             ICallBackClick: ICallBackClick? = null,
             adbEditBlock: ((Dialog, View, eArrowDownloadButton) -> Unit)? = null,
@@ -113,3 +113,44 @@
      * */
   ###   internal open fun View.onDiaGradeSeClickUI(viewPair: Pair<TextView, TextView>? = null)
 
+
+
+# eNotification  系统弹窗通知
+
+##  * 方法说明：初始化
+ * @param mContext: Context；上下文
+ * @param mClazz: Class<*>；点击跳转类
+ * @return eNotification  
+ */
+### eNotification(val mContext: Context, val mClazz: Class<*>)
+
+ ##    /**
+     *说明： 消息发送
+     * @调用方法：eSendNotify()
+     * @param： smallIcon: Int?，小图标
+     * @param：title: String = "系统通知"， 通知标题
+     * @param：text: String = "正在后台运行", 通知内容
+     * @param: sound: String?="" null-无消息，""-默认 ”XX/X“-音频地址,
+     * @param:isForeground:Boolean=false, 是否启是前景通知
+     * @param：notifyId: Int = mNotifyId++，通知ID
+     * @param：builderBlock: ((Notification.Builder) -> Unit)? = null, Notify 构造器扩展
+     * @param：notifyBlock: ((Notification) -> Unit)? = null， Notify 扩展
+     * @return: Int， 返回 notifyId  -1-失败
+     */
+###     open fun eSendNotify(smallIcon: Int?, title: String = "系统通知", text: String = "正在后台运行", sound: String? = "", isForeground: Boolean = false, notifyId:Int = mNotifyId++, builderBlock: ((Notification.Builder) -> Unit)? = null, notifyBlock: ((Notification) -> Unit)? = null): Int
+
+##  /**
+     *说明： 前台服务停止
+     * @调用方法：eStopNotify()
+     * @return: Boolean 返回状态
+     */
+ ###    open fun eStopNotify(): Boolean
+
+
+##  /**
+     *说明： 通知清理
+     * @调用方法：eCleanNotify()
+     * @param notifyId: Int? = null；通知ID  null-全清
+     * @return: Boolean 返回状态
+     */
+  ###   open fun eCleanNotify(notifyId: Int? = null): Boolean
