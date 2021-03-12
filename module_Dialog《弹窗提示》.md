@@ -1,6 +1,6 @@
 # eDiaAlert  弹窗提示
 
-##  * 方法说明：初始化
+##  /** 方法说明：初始化
  * @param context: Context；上下文
  * @param style: Int = R.style.dialog；主题样式
  * @param dismissTime: Long = mDismissTime；动画时间
@@ -9,7 +9,7 @@
 ### eInit(context: Context，style: Int = R.style.dialog,dismissTime: Long = mDismissTime):eDiaAlert
 
 
-  ##  *
+  ##  /**
      * @param title: String? = null,
      * @param body: String? = null,
      * @param foot: String? = null,
@@ -55,7 +55,7 @@
 
 
 
-  ##  *
+  ## /**
      * @param layout: Int ,  布局
      * @param ICallBackClick: IDIYCallBackClick? = null,
      * @param isDisableBack: Boolean = true, 是否禁用返回
@@ -79,7 +79,7 @@
             ): Dialog
 
 
-##    *
+##   /**
      * 说明：点击动画
      * @param it: View?, 点击的控件
      * @param  dismissTime: Long = mDismissTime,点击动画时间
@@ -87,7 +87,7 @@
  ###    open fun onDefaultClickAnimation(it: View?, dismissTime: Long = mDismissTime)
 
 
-## *
+## /**
      * 说明：分级选择器
      * @param gradeTitleArray: Array<String> = arrayOf("请选择小区"), //级别1  标题
      * @param itemDataList: ArrayList<ArrayList<T>> = arrayListOf(), //级别2  子项
@@ -107,7 +107,7 @@
             returnBlock: (ArrayList<T?>) -> Unit  //返回结果组
     ) 
 
- ## *
+ ## /**
      * 说明：默认分级点击动画
      * @param viewPair: Pair<TextView, TextView>? = null, //级别1  标题
      * */
@@ -117,7 +117,7 @@
 
 # eNotification  系统弹窗通知
 
-##  * 方法说明：初始化
+## /** 方法说明：初始化
  * @param mContext: Context；上下文
  * @param mClazz: Class<*>；点击跳转类
  * @return eNotification  
