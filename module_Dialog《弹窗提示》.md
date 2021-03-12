@@ -154,3 +154,29 @@
      * @return: Boolean 返回状态
      */
   ###   open fun eCleanNotify(notifyId: Int? = null): Boolean
+
+
+# eForegroundService 前台服务
+    ##     /**
+         *说明： 参数初始化，弹窗内容定义,可选调用，必须第一位
+         * @调用方法：initParam()
+         * @param： mallIcon: Int?，小图标
+         * @param：title: String = "系统通知"， 通知标题
+         * @param：text: String = "正在后台运行", 通知内容
+         * @param: sound: String?="" null-无消息，""-默认 ”XX/X“-音频地址,
+         * @param:customize:(()->Unit)?=null, 定制扩展
+         */
+    ###     open fun initParam(mallIcon: Int, title: String, text: String, sound: String?, customize: (() -> Unit)? = null)
+
+
+    ##     /**
+         *说明： 开始服务
+         * @调用方法：initStart()
+         * @param： context: Context,上下文
+         * @param：tIntent: Intent, 服务意图
+         * @param：clazz: Class<*>，点击服务打开界面
+         * @param: runJob: Job?=null,自定义前台服务运行Job
+         * @param:isForeground: Boolean = initIsForeground, 是否是前台服务
+         * @param：isVocieWork: Boolean = Build.VERSION_CODES.O >= Build.VERSION.SDK_INT，是否声音保活
+         */
+   ###      open fun initStart(context: Context, tIntent: Intent, clazz: Class<*>, runJob: Job?=null, isForeground: Boolean = initIsForeground, isVocieWork: Boolean = Build.VERSION_CODES.O >= Build.VERSION.SDK_INT) 
