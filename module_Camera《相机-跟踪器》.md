@@ -33,7 +33,7 @@
 
   ##    * 方法说明：初始化
      * @param activity: Activity；活动
-     * @param eOverlayView = activity.frame_ov_tracking；叠加试图控件
+     * @param overlayView:eOverlayView = activity.frame_ov_tracking；叠加试图控件
      * @param paint: Paint? = null ；画笔
      * @return eMultiBoxTracker  
      */
