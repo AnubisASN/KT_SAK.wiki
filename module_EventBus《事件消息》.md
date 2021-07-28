@@ -13,8 +13,7 @@
     noinline onReceived: (T) -> Unit):T
 
 
-  ## /**
- * 线程事件监听
+  ## /** 线程事件监听
  *  @param coroutineScope: CoroutineScope,协程范围
  *  @param isSticky: Boolean = false,是否粘性消息
  * @param  onReceived: (T) -> Unit，结果回调
